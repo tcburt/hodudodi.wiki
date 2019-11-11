@@ -1,2 +1,0 @@
-* Question
-Is org format supported for github wiki?
