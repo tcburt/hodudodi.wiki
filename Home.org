@@ -1,3 +1,5 @@
+#+TITLE: hodudodi
+
 Learning and teaching are intertwined. This project is for material that I
 have generated for teaching, presenting, and learning.
 
