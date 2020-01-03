@@ -1,4 +1,5 @@
-* Physics
+* Cheatsheets
+** Physics
   - University Physics I --- Basics :: Preliminaries for a calculus-based
        physics course introducing mechanics and waves.
        [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/UPI-basics.pdf][pdf leaflet]] 
@@ -9,7 +10,7 @@
        their relationships covering translation, rotation, and
        energy. [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/ConceptMap-Kinematics.pdf][pdf sheet]]
 
-*  Quantum Information Processing
+**  Quantum Information Processing
 
 Note: Cheat sheets in the QIP domain are identified with either a number or
 Greek letter, where the former indicates generally non-mathematical content
@@ -18,6 +19,10 @@ while the latter has much more technical rigor.
   - Quantum Information Processing 0 (draft) :: A non-mathematical introduction
        to quantum information
        concepts. [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/QIP-0.pdf][pdf leaflet]]
-  - Quantum Information Processing $\alpha$ (draft) :: Dense introduction
+  - Quantum Information Processing \alpha (draft) :: Dense introduction
        to key concepts in quantum
        physics. [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/QIP-alpha.pdf][pdf leaflet]] 
+
+* Presentations
+** Quantum Information
+  - A Physicist Peeks into Quantum Architecture: Fractured Fairy Tales About Quantum Computer Engineering :: An introduction to quantum information science and technology (originally for a computer and electrical engineering graduate seminar at the Rochester Institute of Technology). [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/20191004-QIST-Intro-ECE-RIT.pdf][charts (print)]]
