@@ -25,4 +25,8 @@ while the latter has much more technical rigor.
 
 * Presentations
 ** Quantum Information
-  - A Physicist Peeks into Quantum Architecture: Fractured Fairy Tales About Quantum Computer Engineering :: An introduction to quantum information science and technology (originally for a computer and electrical engineering graduate seminar at the Rochester Institute of Technology). [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/20191004-QIST-Intro-ECE-RIT.pdf][charts (print)]]
+  - A Physicist Peeks into Quantum Architecture: Fractured Fairy Tales
+       About Quantum Computer Engineering :: An introduction to quantum
+       information science and technology (originally for a computer and
+       electrical engineering graduate seminar at the Rochester Institute
+       of Technology). [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/20191004-QIST-Intro-ECE-RIT_print.pdf][print]], [[https://github.com/tcburt/hodudodi/blob/master/docLibrary/20191004-QIST-Intro-ECE-RIT.pdf][electronic presentation]]
